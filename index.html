@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Ambulance Service - 24/7 Emergency Medical Services</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Normal Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+
+<!-- For Apple Devices -->
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png">
+
+
+</head>
+<body>
+    <!-- Navbar -->
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Malik Ambulance</h1>
+                    <p>Emergency Services</p>
+                </div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#booking">Book Ambulance</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#vehicle">Vehicles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <a href="tel:03085757003" class="emergency-call-btn">
+                <i class="fas fa-phone"></i>Emergency Call
+            </a>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#services"><i class="fas fa-ambulance"></i> Services</a></li>
+            <li><a href="#booking"><i class="fas fa-calendar-plus"></i> Book Ambulance</a></li>
+            <li><a href="#about"><i class="fas fa-info-circle"></i> About Us</a></li>
+            <li><a href="#vehicle"><i class="fas fa-truck-medical"></i> Vehicles</a></li>
+            <li><a href="#contact"><i class="fas fa-phone"></i> Contact</a></li>
+        </ul>
+        <a href="tel:03085757003" class="mobile-emergency-btn">
+            <i class="fas fa-phone"></i> Emergency Call
+        </a>
+    </div>
+
+    
+
+<br><br>
+    <!-- HOME SECTION -------------------------- -->
+<section id="home" class="ems-hero-wrapper">
+        <div class="ems-service-badge">Emergency Medical Services</div>
+        
+        <h1 class="ems-main-title">Saving Lives, One Call Away</h1>
+        
+        <p class="ems-description-text">
+            Professional ambulance services with rapid response, advanced medical equipment, and experienced paramedics available 24/7.
+        </p>
+        
+        <div class="ems-action-buttons">
+            <a href="tel:03085757003" class="ems-call-btn">
+                <svg class="ems-phone-icon" viewBox="0 0 24 24">
+                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                </svg>
+                Call Now: 03085757003
+            </a>
+            <a href="#contact" class="ems-quote-btn">Get Quote</a>
+        </div>
+        
+        <div class="ems-features-grid">
+            <div class="ems-feature-item">
+                <svg class="ems-icon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12,6 12,12 16,14"/>
+                </svg>
+                24/7 Available
+            </div>
+            <div class="ems-feature-item">
+                <svg class="ems-icon" viewBox="0 0 24 24">
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                    <path d="m9 14 2 2 4-4"/>
+                </svg>
+                Trained Paramedics
+            </div>
+            <div class="ems-feature-item">
+                <svg class="ems-icon" viewBox="0 0 24 24">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+                Instant Response
+            </div>
+            <div class="ems-feature-item">
+                <svg class="ems-icon" viewBox="0 0 24 24">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                </svg>
+                GPS Tracking
+            </div>
+        </div>
+    </section>
+
+    <section  id="services" class="services-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="section-title">Emergency Medical Services</h2>
+                <p class="section-description">
+                    Professional ambulance services equipped with state-of-the-art medical equipment 
+                    and experienced healthcare professionals, available 24/7 for all your emergency and 
+                    non-emergency medical transportation needs.
+                </p>
+                <div class="emergency-buttons">
+                    <a href="tel:03085757003" class="emergency-btn">
+                        📞 Emergency: 03085757003
+                    </a>
+                    <a href="#booking" class="emergency-btn book-btn">
+                        Book Ambulance Service
+                    </a>
+                </div>
+            </div>
+
+            <!-- Main Services Grid -->
+            <div class="services-grid">
+                <!-- Basic Life Support -->
+                <div class="service-card">
+                    <div class="service-header bls">
+                        <div class="service-info">
+                            <h3>Basic Life Support (BLS)</h3>
+                            <div class="service-timing">
+                                <div class="timing-badge">⏱️ 5-8 minutes</div>
+                                <div class="service-price"></div>
+                            </div>
+                        </div>
+                        <div class="service-icon">🚑</div>
+                    </div>
+                    <div class="service-body">
+                        <p class="service-description">
+                            Essential emergency medical care and transportation with trained EMTs and basic 
+                            medical equipment.
+                        </p>
+                        <div class="equipment-title">Equipment & Features:</div>
+                        <ul class="equipment-list">
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Trained EMT Staff
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Oxygen Supply
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                First Aid Equipment
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                GPS Tracking
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="#booking" class="btn-book">Book Now</a>
+                            <a href="tel:03085757003" class="btn-call">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced Life Support -->
+                <div class="service-card">
+                    <div class="service-header als">
+                        <div class="service-info">
+                            <h3>Advanced Life Support (ALS)</h3>
+                            <div class="service-timing">
+                                <div class="timing-badge">⏱️ 5-8 minutes</div>
+                                <div class="service-price"></div>
+                            </div>
+                        </div>
+                        <div class="service-icon">❤️</div>
+                    </div>
+                    <div class="service-body">
+                        <p class="service-description">
+                            Critical care ambulance service with advanced medical equipment and paramedic 
+                            staff for serious emergencies.
+                        </p>
+                        <div class="equipment-title">Equipment & Features:</div>
+                        <ul class="equipment-list">
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Certified Paramedics
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Advanced Cardiac Life Support
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Ventilator Support
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Defibrillator
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="#booking" class="btn-book">Book Now</a>
+                            <a href="tel:03085757003" class="btn-call">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ICU Ambulance -->
+                <div class="service-card">
+                    <div class="service-header icu">
+                        <div class="service-info">
+                            <h3>ICU Ambulance</h3>
+                            <div class="service-timing">
+                                <div class="timing-badge">⏱️ 10-15 minutes</div>
+                                <div class="service-price"></div>
+                            </div>
+                        </div>
+                        <div class="service-icon">🛡️</div>
+                    </div>
+                    <div class="service-body">
+                        <p class="service-description">
+                            Mobile intensive care unit for critical patients requiring constant monitoring and 
+                            advanced life support.
+                        </p>
+                        <div class="equipment-title">Equipment & Features:</div>
+                        <ul class="equipment-list">
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                ICU Equipment
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Ventilator & Monitors
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Critical Care Nurses
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Multi-Parameter Monitoring
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Medication Pumps
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="#booking" class="btn-book">Book Now</a>
+                            <a href="tel:03085757003" class="btn-call">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patient Transfer -->
+                <div class="service-card">
+                    <div class="service-header transfer">
+                        <div class="service-info">
+                            <h3>Patient Transfer</h3>
+                            <div class="service-timing">
+                                <div class="timing-badge">⏱️ 30-60 minutes</div>
+                                <div class="service-price"></div>
+                            </div>
+                        </div>
+                        <div class="service-icon"><i class="fas fa-users"></i></div>
+                        
+                    </div>
+                    <div class="service-body">
+                        <p class="service-description">
+                            Safe and comfortable inter-hospital transfers with appropriate medical supervision 
+                            and care.
+                        </p>
+                        <div class="equipment-title">Equipment & Features:</div>
+                        <ul class="equipment-list">
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Medical Supervision
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Comfortable Transport
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Medical Records Transfer
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Insurance Coordination
+                            </li>
+                            <li class="equipment-item">
+                                <div class="check-icon">✓</div>
+                                Family Communication
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="#booking" class="btn-book">Book Now</a>
+                            <a href="tel:03085757003" class="btn-call">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Services -->
+            <div class="additional-services">
+                <h3 class="additional-title">Additional Services</h3>
+                <div class="additional-grid">
+                    <div class="additional-card">
+                        <div class="additional-icon">✓</div>
+                        <div class="additional-name">Dead Body Transportation</div>
+                    </div>
+                    <div class="additional-card">
+                        <div class="additional-icon">✓</div>
+                        <div class="additional-name">Medical Equipment Transport</div>
+                    </div>
+                    <div class="additional-card">
+                        <div class="additional-icon">✓</div>
+                        <div class="additional-name">Organ Transportation</div>
+                    </div>
+                    <div class="additional-card">
+                        <div class="additional-icon">✓</div>
+                        <div class="additional-name">Blood Bank Services</div>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -------------------------------------------------->
+    <section id="booking" class="booking-section">
+        <div class="booking-container">
+            <div class="emergency-alert">
+                <div class="emergency-alert-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="emergency-alert-content">
+                    <h3>Life-Threatening Emergency?</h3>
+                    <p>For immediate life-threatening emergencies, please call our emergency hotline directly instead of using this form.</p>
+                    <a href="tel:03085757003" class="emergency-call-alert-btn">
+                        <i class="fas fa-phone"></i> Call Now: 03085757003
+                    </a>
+                </div>
+            </div>
+
+            <div class="booking-grid">
+                <div class="booking-form-container">
+                    <div class="booking-form-header">
+                        <div class="booking-form-header-icon">
+                            <i class="fas fa-ambulance"></i>
+                        </div>
+                        <div>
+                            <h3>Book Ambulance Service</h3>
+                            <p>Fill out the form below for non-emergency ambulance booking. We'll contact you to confirm details.</p>
+                        </div>
+                    </div>
+
+                    <form action="https://formspree.io/f/xjkegzvp" method="POST">
+    <div class="form-row">
+        <div class="form-group">
+            <label for="full-name">Full Name *</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Enter patient's full name" required>
+        </div>
+        <div class="form-group">
+            <label for="phone-number">Phone Number *</label>
+            <input type="tel" id="phone-number" name="phone-number" placeholder="03085757003" required>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="pickup-location">Pickup Location *</label>
+        <input type="text" id="pickup-location" name="pickup-location" placeholder="Enter full pickup address" required>
+    </div>
+
+    <div class="form-group">
+        <label for="destination">Destination Hospital/Clinic *</label>
+        <input type="text" id="destination" name="destination" placeholder="Enter hospital or clinic name/address" required>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label for="service-type">Service Type *</label>
+            <select id="service-type" name="service-type" required>
+                <option value="">Select service type</option>
+                <option value="basic-life-support">Basic Life Support</option>
+                <option value="advanced-life-support">Advanced Life Support</option>
+                <option value="icu-ambulance">ICU Ambulance</option>
+                <option value="patient-transport">Patient Transport</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="emergency-type">Emergency Type</label>
+            <select id="emergency-type" name="emergency-type">
+                <option value="">Select emergency type</option>
+                <option value="medical-emergency">Medical Emergency</option>
+                <option value="accident-injury">Accident/Injury</option>
+                <option value="routine-transfer">Routine Transfer</option>
+                <option value="discharge">Hospital Discharge</option>
+                <option value="appointment">Medical Appointment</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="additional-details">Additional Details</label>
+        <textarea id="additional-details" name="additional-details" rows="3" placeholder="Please provide any additional information about the patient's condition, special requirements, or accessibility needs..."></textarea>
+    </div>
+
+    <!-- hidden input so Formspree knows your email -->
+    <input type="hidden" name="_replyto" value="Malikambulanceservices@gmail.com">
+    <button type="submit" class="submit-btn">
+        <i class="fas fa-paper-plane"></i> Book Ambulance Service
+    </button>
+</form>
+                </div>
+
+                <div class="sidebar">
+                    <div class="response-times-card">
+                        <div class="card-header">
+                            <div class="card-header-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h4>Response Times</h4>
+                        </div>
+                        <div class="response-time-item">
+                            <span>Emergency:</span>
+                            <span class="response-badge emergency">5-8 minutes</span>
+                        </div>
+                        <div class="response-time-item">
+                            <span>Non-Emergency:</span>
+                            <span class="response-badge non-emergency">15-30 minutes</span>
+                        </div>
+                        <div class="response-time-item">
+                            <span>Transfer:</span>
+                            <span class="response-badge scheduled">As Scheduled</span>
+                        </div>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="card-header">
+                            <div class="card-header-icon">
+                                <i class="fas fa-briefcase-medical"></i>
+                            </div>
+                            <h4>Equipment Available</h4>
+                        </div>
+                        <ul class="equipment-list">
+                            <li>Oxygen Supply & Ventilator</li>
+                            <li>Cardiac Monitor & Defibrillator</li>
+                            <li>IV Fluids & Medications</li>
+                            <li>Stretcher & Immobilization</li>
+                            <li>GPS Tracking & Communication</li>
+                        </ul>
+                    </div>
+
+                    <div class="help-card">
+                        <div class="card-header">
+                            <div class="card-header-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h4>Need Help?</h4>
+                        </div>
+                        <div class="help-card-content">
+                            <p>Call our 24/7 hotline for assistance with booking or emergency situations.</p>
+                            <div class="help-phone">03085757003</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us ------------------------------------------------------------->
+    
+
+     <!-- Hero Section -->
+    <section  id="about" class="hero-section">
+        <div class="container">
+            <div class="trust-badge">Trusted Medical Emergency Services</div>
+            <h1 class="hero-title">Saving Lives is Our <span class="mission">Mission</span></h1>
+            <p class="hero-description">
+                For over a decade, Malik Ambulance Service has been the trusted choice for 
+                emergency medical transportation, providing professional, compassionate care when 
+                every moment matters most.
+            </p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Years of Service</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Lives Saved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Available</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Medical Staff</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <div class="container">
+        <section class="mission-section">
+            <h2 class="mission-title">Our Mission</h2>
+            <p class="mission-text">
+                "To provide exceptional emergency medical services with rapid response, advanced medical care, and 
+                compassionate support to our community, ensuring that help is always just a call away when life-
+                threatening situations arise."
+            </p>
+        </section>
+    </div>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="section-title">Our Core Values</h2>
+            <p class="section-subtitle">The principles that guide everything we do</p>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">❤️</div>
+                    <h3 class="value-title">Compassionate Care</h3>
+                    <p class="value-description">
+                        We treat every patient with dignity, respect, and the highest level of medical care in 
+                        their time of need.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">🛡️</div>
+                    <h3 class="value-title">Professional Excellence</h3>
+                    <p class="value-description">
+                        Our certified medical professionals maintain the highest standards of emergency 
+                        medical care and patient safety.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">⚡</div>
+                    <h3 class="value-title">Rapid Response</h3>
+                    <p class="value-description">
+                        Every second counts in emergencies. We pride ourselves on our quick response times 
+                        and efficient service delivery.
+                    </p>
+                </div>
+                
+                
+            </div>
+
+            <!-- Team and Certifications Section -->
+            <div class="bottom-section">
+                <div class="info-card">
+                    <h3 class="info-title">
+                        <div class="info-icon">
+                         <i class="fas fa-users"></i>
+                        </div>
+                        Our Medical Team
+                    </h3>
+                    <p class="info-description">
+                        Our team consists of highly trained and certified medical professionals, including 
+                        paramedics, EMTs, and critical care nurses who are dedicated to providing the highest 
+                        quality emergency medical care.
+                    </p>
+                    <ul class="feature-list">
+                        <li class="feature-item">
+                            <div class="check-icon">✓</div>
+                            Certified Paramedics & EMTs
+                        </li>
+                        <li class="feature-item">
+                            <div class="check-icon">✓</div>
+                            Critical Care Nurses
+                        </li>
+                        <li class="feature-item">
+                            <div class="check-icon">✓</div>
+                            24/7 Medical Director Oversight
+                        </li>
+                        <li class="feature-item">
+                            <div class="check-icon">✓</div>
+                            Continuous Training & Education
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="info-card">
+                    <h3 class="info-title">
+                        <div class="info-icon">🏆</div>
+                        Certifications & Licenses
+                    </h3>
+                    <p class="info-description">
+                        We maintain all required certifications and licenses to provide the highest standard of 
+                        emergency medical care.
+                    </p>
+                    <ul class="feature-list">
+                        <li class="cert-item">
+                            <div class="cert-badge">C</div>
+                            Advanced Cardiac Life Support (ACLS)
+                        </li>
+                        <li class="cert-item">
+                            <div class="cert-badge">C</div>
+                            Basic Life Support (BLS)
+                        </li>
+                        <li class="cert-item">
+                            <div class="cert-badge">C</div>
+                            Pediatric Advanced Life Support (PALS)
+                        </li>
+                        <li class="cert-item">
+                            <div class="cert-badge">C</div>
+                            Emergency Medical Technician (EMT)
+                        </li>
+                        <li class="cert-item">
+                            <div class="cert-badge">C</div>
+                            Paramedic National Registry
+                        </li>
+                        <li class="cert-item">
+                            <div class="cert-badge">C</div>
+                            DOT Medical Transport License
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicles  ------------------------------------------------------->
+    <section  id="vehicle" class="vehicles-section">
+        <div class="container">
+            <h2 class="section-title">Our Vehicles</h2>
+            
+        <div class="vehicles-gallery">
+    <!-- Vehicle 1 -->
+    <div class="vehicle-image" onclick="openModal('vehicle1')">
+        <img src="assets/11.jpg" alt="Japanese Car" id="vehicle1">
+        <div class="image-overlay">
+            <div class="overlay-title">Japanese Car</div>
+            <div class="overlay-description">Reliable Japanese car used for emergency transport</div>
+        </div>
+    </div>
+    
+    <!-- Vehicle 2 -->
+    <div class="vehicle-image" onclick="openModal('vehicle2')">
+        <img src="assets/2.jpg" alt="Hiace R" id="vehicle2">
+        <div class="image-overlay">
+            <div class="overlay-title">Hiace R</div>
+            <div class="overlay-description">Spacious Hiace R model for medical emergencies</div>
+        </div>
+    </div>
+    
+    <!-- Vehicle 3 -->
+    <div class="vehicle-image" onclick="openModal('vehicle3')">
+        <img src="assets/1.jpg" alt="Japanese Carry Daba" id="vehicle3">
+        <div class="image-overlay">
+            <div class="overlay-title">Japanese</div>
+            <div class="overlay-description">Compact Japanese Carry Daba ambulance service</div>
+        </div>
+    </div>
+
+    <!-- Vehicle 4 -->
+    <div class="vehicle-image" onclick="openModal('vehicle4')">
+        <img src="assets/22.jpg" alt="Hiace" id="vehicle4">
+        <div class="image-overlay">
+            <div class="overlay-title">Hiace</div>
+            <div class="overlay-description">Standard Hiace model equipped for patient care</div>
+        </div>
+    </div> 
+    
+    <!-- Vehicle 5 -->
+    <div class="vehicle-image" onclick="openModal('vehicle5')">
+        <img src="assets/33.jpg" alt="Hiace" id="vehicle5">
+        <div class="image-overlay">
+            <div class="overlay-title">Hiace</div>
+            <div class="overlay-description">Reliable Hiace ambulance with modern equipment</div>
+        </div>
+    </div> 
+
+    <!-- Vehicle 6 -->
+    <div class="vehicle-image" onclick="openModal('vehicle6')">
+        <img src="assets/3.jpg" alt="Inside View Stretcher" id="vehicle6">
+        <div class="image-overlay">
+            <div class="overlay-title">Inside View Stretcher</div>
+            <div class="overlay-description">Patient stretcher inside view with medical setup</div>
+        </div>
+    </div>  
+</div>
+
+
+
+            </div>
+        </div>
+    </section>
+
+
+     <!-- Modal for full size image -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+    
+
+    <!-- Contact -->
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <h3>Emergency Hotlines</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Primary:</strong> 030-8575-7003<br>
+                            <strong>Secondary:</strong> +92 33-1858-7484
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email:</strong><br>
+                            Malikambulanceservices@gmail.com<br>
+                            zubair123@gmail.com
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Availability:</strong><br>
+                            24 Hours - 7 Days a Week
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Service Area:</strong><br>
+                            Rawalpindi, Punjab, Pakistan
+                        </div>
+                    </div>
+                    <a href="https://wa.me/923318587484" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Emergency
+                    </a>
+                </div>
+                <div class="fade-in">
+                    <form action="mailto:Malikambulanceservices@gmail.com" method="POST" enctype="text/plain">
+                        <h3 style="margin-bottom: 1.5rem; color: #374151;">Send Message</h3>
+
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" name="Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" name="Email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="Message" rows="4" required></textarea>
+                        </div>
+
+                        <button type="submit" class="cta-button" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        </form>
+                </div>
+            </div>
+            
+            <div class="map-container fade-in" style="margin-top: 3rem; text-align: center;">
+                <!-- Google Map Embed -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.995865658176!2d73.03825471952262!3d33.59726309926953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df93a7a98e9ab5%3A0xa1454da3e184543f!2sNelson%20Medical%20Complex!5e0!3m2!1sen!2s!4v169xxxxxxx!5m2!1sen!2s"
+                    width="100%"
+                    height="100%"
+                    style="border:0; border-radius: 15px;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div style="font-size: 1.5rem; margin-bottom: 1rem;">
+                <i class="fas fa-ambulance"></i> Malik Ambulance Service
+            </div>
+            <div class="emergency-number" style="font-size: 1.2rem; margin-bottom: 1rem;">
+                Emergency Hotline: 030-8575-7003
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/923318587484"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 Malik Ambulance Service. All rights reserved. | Saving Lives 24/7</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
